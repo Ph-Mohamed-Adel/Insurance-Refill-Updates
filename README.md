@@ -1,6 +1,6 @@
 # Insurance Refill Updates
 
-This public repository contains **update metadata and signed-by-hash patch packages only** for the Insurance Refill Desktop Google Drive channel.
+This public repository contains **update metadata and SHA-256 integrity-verified patch packages only** for the Insurance Refill Desktop Google Drive channel.
 
 The application source code and credentials remain in the private source repository. Never commit tokens, OAuth credentials, databases, customer data, or application source code here.
 
