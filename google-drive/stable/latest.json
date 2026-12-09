@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "productId": "InsuranceRefill.Desktop.GoogleDrive",
+  "track": "google-drive",
+  "latestVersion": "2.0.11",
+  "publishedAt": null,
+  "patches": []
+}
