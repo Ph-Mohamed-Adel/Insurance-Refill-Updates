@@ -2,7 +2,17 @@
   "schemaVersion": 1,
   "productId": "InsuranceRefill.Desktop.GoogleDrive",
   "track": "google-drive",
-  "latestVersion": "2.0.11",
-  "publishedAt": null,
-  "patches": []
+  "latestVersion": "2.0.13",
+  "publishedAt": "2026-12-09T18:41:04.8718101Z",
+  "patches": [
+    {
+      "fromVersion": "2.0.11",
+      "toVersion": "2.0.13",
+      "fileName": "InsuranceRefill-Patch-GoogleDrive-2.0.11-to-2.0.13.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel/Insurance-Refill-Updates/main/google-drive/stable/packages/InsuranceRefill-Patch-GoogleDrive-2.0.11-to-2.0.13.zip",
+      "sizeBytes": 2313941,
+      "sha256": "dd9a9f4d602cf6589f50196bab13552200f3c1c08eae9bacea63c6f813fda8ef",
+      "minimumUpdaterVersion": "2.1.0"
+    }
+  ]
 }
