@@ -67,15 +67,6 @@
       "sizeBytes": 534036,
       "sha256": "1006bb0ba7d025516cf0c4434750bf2b5ddf3267f59455b06792219d23d1fa8f",
       "minimumUpdaterVersion": "2.1.0"
-    },
-    {
-      "fromVersion": "2.0.13",
-      "toVersion": "2.0.18",
-      "fileName": "InsuranceRefill-Patch-GoogleDrive-2.0.13-to-2.0.18.zip",
-      "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel/Insurance-Refill-Updates/main/google-drive/stable/packages/InsuranceRefill-Patch-GoogleDrive-2.0.13-to-2.0.18.zip",
-      "sizeBytes": 534040,
-      "sha256": "66d14aedce53cb4ab6237fe5dfef937f298d145cc24cd162dba728b0b3d595c6",
-      "minimumUpdaterVersion": "2.1.0"
     }
   ]
 }
