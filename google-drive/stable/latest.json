@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "productId": "InsuranceRefill.Desktop.GoogleDrive",
   "track": "google-drive",
-  "latestVersion": "2.1.1",
-  "publishedAt": "2026-12-11T19:49:18.5223355Z",
+  "latestVersion": "2.1.2",
+  "publishedAt": "2026-12-11T22:02:47.6958184Z",
   "patches": [
     {
       "fromVersion": "2.0.11",
@@ -211,6 +211,33 @@
       "sizeBytes": 593595,
       "sha256": "338e93ed94dcc08db070888905d43cc51a06cc896a2e28429a10333af9f97fa0",
       "minimumUpdaterVersion": "2.1.0"
+    },
+    {
+      "fromVersion": "2.1.1",
+      "toVersion": "2.1.2",
+      "fileName": "InsuranceRefill-Patch-GoogleDrive-2.1.1-to-2.1.2.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel/Insurance-Refill-Updates/main/google-drive/stable/packages/InsuranceRefill-Patch-GoogleDrive-2.1.1-to-2.1.2.zip",
+      "sizeBytes": 594949,
+      "sha256": "e9389176930a16d11f5c4b3fb04f988e687790d4e76da5d05384b6b42a3d34d8",
+      "minimumUpdaterVersion": "2.1.0"
+    },
+    {
+      "fromVersion": "2.0.13",
+      "toVersion": "2.1.2",
+      "fileName": "InsuranceRefill-Patch-GoogleDrive-2.0.13-to-2.1.2.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel/Insurance-Refill-Updates/main/google-drive/stable/packages/InsuranceRefill-Patch-GoogleDrive-2.0.13-to-2.1.2.zip",
+      "sizeBytes": 594953,
+      "sha256": "ba026a9c432dbde2cef512429c9399f1a6893684a93cd8d419883037d40bbb85",
+      "minimumUpdaterVersion": "2.1.0"
     }
-  ]
+  ],
+  "coordinator": {
+    "version": "2.1.2",
+    "fileName": "Insurance-Branch-Coordinator-2.1.2.zip",
+    "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel/Insurance-Refill-Updates/main/google-drive/stable/coordinator/Insurance-Branch-Coordinator-2.1.2.zip",
+    "sizeBytes": 8083,
+    "sha256": "8ac6caa5cbba88d858c3d7a037d406ce86f27c421e4ed81684836af70318cdd6",
+    "deploymentId": "AKfycbyJMimksmWQIh418P7CKkNsBhCSqVwO0eqss9nIZ4q4iH3ebdeH0kFpoxHzH0sYoDBL",
+    "deploymentMode": "update-existing-api-executable"
+  }
 }
