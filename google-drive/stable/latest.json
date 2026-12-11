@@ -3,7 +3,7 @@
   "productId": "InsuranceRefill.Desktop.GoogleDrive",
   "track": "google-drive",
   "latestVersion": "2.1.2",
-  "publishedAt": "2026-12-11T22:05:05.7012462Z",
+  "publishedAt": "2026-12-11T22:07:51.9237780Z",
   "patches": [
     {
       "fromVersion": "2.0.11",
@@ -217,8 +217,8 @@
       "toVersion": "2.1.2",
       "fileName": "InsuranceRefill-Patch-GoogleDrive-2.1.1-to-2.1.2.zip",
       "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel/Insurance-Refill-Updates/main/google-drive/stable/packages/InsuranceRefill-Patch-GoogleDrive-2.1.1-to-2.1.2.zip",
-      "sizeBytes": 594934,
-      "sha256": "86a45f8ad2e0626015909341a0f6dc0e2b434c6a53d3ef6c577f921b7be90076",
+      "sizeBytes": 594944,
+      "sha256": "31a43af7f14ffcb761d0ca26898473625ae69f00e84680dd6e5aabaec42d4903",
       "minimumUpdaterVersion": "2.1.0"
     },
     {
@@ -226,8 +226,8 @@
       "toVersion": "2.1.2",
       "fileName": "InsuranceRefill-Patch-GoogleDrive-2.0.13-to-2.1.2.zip",
       "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel/Insurance-Refill-Updates/main/google-drive/stable/packages/InsuranceRefill-Patch-GoogleDrive-2.0.13-to-2.1.2.zip",
-      "sizeBytes": 594939,
-      "sha256": "cf5913c0ad7133232858d2dc40d7695d293904e9c3c7472666ead95b34907383",
+      "sizeBytes": 594948,
+      "sha256": "c5925c2dcaf5cf0789047d1b2e4cbcbc2553d2a242e52bd5d71dbc788a366c19",
       "minimumUpdaterVersion": "2.1.0"
     }
   ],
@@ -235,8 +235,8 @@
     "version": "2.1.2",
     "fileName": "Insurance-Branch-Coordinator-2.1.2.zip",
     "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel/Insurance-Refill-Updates/main/google-drive/stable/coordinator/Insurance-Branch-Coordinator-2.1.2.zip",
-    "sizeBytes": 8083,
-    "sha256": "63ac889a3011450627c33fbc465b221f316c0355b1db0dcd466eee4eb5437dc9",
+    "sizeBytes": 8184,
+    "sha256": "9dddd456617cbbe9bf8d45677b2648deb5abebd3101eb3cc96de502cd1dcac04",
     "deploymentId": "AKfycbyJMimksmWQIh418P7CKnNsBhCSqVwO0eqss9nIZ4q4iH3ebdeH0kFpoxHzH0sYoDBL",
     "deploymentMode": "update-existing-api-executable"
   }
