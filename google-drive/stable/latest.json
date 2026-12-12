@@ -3,7 +3,7 @@
   "productId": "InsuranceRefill.Desktop.GoogleDrive",
   "track": "google-drive",
   "latestVersion": "2.1.2",
-  "publishedAt": "2026-12-12T09:51:13.0519913Z",
+  "publishedAt": "2026-12-12T11:04:51.4762544Z",
   "patches": [
     {
       "fromVersion": "2.0.11",
@@ -217,8 +217,8 @@
       "toVersion": "2.1.2",
       "fileName": "InsuranceRefill-Patch-GoogleDrive-2.1.1-to-2.1.2.zip",
       "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel/Insurance-Refill-Updates/main/google-drive/stable/packages/InsuranceRefill-Patch-GoogleDrive-2.1.1-to-2.1.2.zip",
-      "sizeBytes": 594966,
-      "sha256": "e99dd3c52d5ba444c1580827ac27b1e5906818f0fafd3daba3204661d69812fc",
+      "sizeBytes": 594952,
+      "sha256": "4842f9c6dc1d5bd27eeb0b9646658d821c99105130740aa69083741347b74fd1",
       "minimumUpdaterVersion": "2.1.0"
     },
     {
@@ -226,8 +226,8 @@
       "toVersion": "2.1.2",
       "fileName": "InsuranceRefill-Patch-GoogleDrive-2.0.13-to-2.1.2.zip",
       "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel/Insurance-Refill-Updates/main/google-drive/stable/packages/InsuranceRefill-Patch-GoogleDrive-2.0.13-to-2.1.2.zip",
-      "sizeBytes": 594970,
-      "sha256": "60f18b7e98071ddc344da09d8b920329bcba7088796c05d16aa6381706b19c33",
+      "sizeBytes": 594956,
+      "sha256": "2f2d36c672ae3fb7345196e8970c20e8aacbd3ddc264565a1118b0075ab1af37",
       "minimumUpdaterVersion": "2.1.0"
     }
   ],
@@ -236,7 +236,7 @@
     "fileName": "Insurance-Branch-Coordinator-2.1.2.zip",
     "downloadUrl": "https://raw.githubusercontent.com/Ph-Mohamed-Adel/Insurance-Refill-Updates/main/google-drive/stable/coordinator/Insurance-Branch-Coordinator-2.1.2.zip",
     "sizeBytes": 8184,
-    "sha256": "e2cb51104b3eb77ea778c158fbb619da759af05026f15e46817e131a0a5e5e7f",
+    "sha256": "c65d6372123fd700fbc93b071cfecc5068169458c55dc97b0b597a18ecca1b04",
     "deploymentId": "AKfycbyJMimksmWQIh418P7CKnNsBhCSqVwO0eqss9nIZ4q4iH3ebdeH0kFpoxHzH0sYoDBL",
     "deploymentMode": "update-existing-api-executable"
   }
